@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://vqim6anuohi2"
+
+[deps]
+
+files=["res://config/balance.key.translation", "res://config/balance.value.translation", "res://config/balance.unit.translation", "res://config/balance.description.translation"]
+
+source_file="res://config/balance.csv"
+dest_files=["res://config/balance.key.translation", "res://config/balance.value.translation", "res://config/balance.unit.translation", "res://config/balance.description.translation"]
+
+[params]
+
+compress=true
+delimiter=0

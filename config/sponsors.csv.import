@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cdo7py610pfp5"
+
+[deps]
+
+files=["res://config/sponsors.name.translation", "res://config/sponsors.min.translation", "res://config/sponsors.payment.translation", "res://config/sponsors.description.translation"]
+
+source_file="res://config/sponsors.csv"
+dest_files=["res://config/sponsors.name.translation", "res://config/sponsors.min.translation", "res://config/sponsors.payment.translation", "res://config/sponsors.description.translation"]
+
+[params]
+
+compress=true
+delimiter=0

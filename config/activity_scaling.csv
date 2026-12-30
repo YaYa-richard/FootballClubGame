@@ -1,0 +1,6 @@
+key,value,description
+attribute_weight,0.20,对应属性相对50点的收益影响系数
+morale_weight,0.15,士气相对50点的收益影响系数
+fatigue_penalty,0.15,满疲劳时的收益惩罚系数
+non_training_talent_weight,0.30,非训练收益受天赋倍率影响的比例
+random_spread,0.10,每人每周随机倍率偏差范围

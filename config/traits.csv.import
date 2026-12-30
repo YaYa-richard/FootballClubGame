@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://6scqffqt7t48"
+
+[deps]
+
+files=["res://config/traits.name.translation", "res://config/traits.description.translation", "res://config/traits.training.translation"]
+
+source_file="res://config/traits.csv"
+dest_files=["res://config/traits.name.translation", "res://config/traits.description.translation", "res://config/traits.training.translation"]
+
+[params]
+
+compress=true
+delimiter=0

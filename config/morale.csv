@@ -1,0 +1,7 @@
+key,value,description
+starting_morale,70,新成员初始士气
+win_morale,8,胜利后在校成员士气变化
+loss_morale,-5,失利或弃权后在校成员士气变化
+bonding_morale,12,参加团建的成员士气变化
+weekly_event_chance,0.12,非假期每周随机事件概率
+low_morale_threshold,25,低士气预警阈值

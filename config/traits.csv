@@ -1,0 +1,4 @@
+id,name,description,training_multiplier
+hard_worker,训练达人,训练成长提高10%,1.1
+steady,稳扎稳打,训练成长保持稳定,1.0
+quick_learner,学习迅速,训练成长提高5%,1.05

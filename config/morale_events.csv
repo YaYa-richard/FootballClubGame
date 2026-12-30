@@ -1,0 +1,6 @@
+id,title,description,morale_delta,weight
+encouragement,意外鼓励,收到同学的鼓励和支持,8,4
+improvement,小小突破,练习时取得令人高兴的进步,6,3
+club_friend,社团友谊,和社团伙伴建立了更深的友谊,7,3
+setback,状态低迷,近期的表现没有达到自己的期望,-7,2
+stress,校园压力,学业和社团生活带来了一些压力,-6,2
